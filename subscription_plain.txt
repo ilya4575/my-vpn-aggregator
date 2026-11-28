@@ -1,2 +1,2 @@
-vless://3eb053cb-d6f8-4b31-8180-222e1cc6f8ff@djj.zjlo.top:23169?security=tls&type=tcp&packetEncoding=none&allowInsecure=0&sni=djj.zjlo.top&fp=chrome&flow=xtls-rprx-vision#WIFI
-vless://5db72264-1d45-0068-8f7e-d1574b43008e@89.223.17.67:443?encryption=none&flow=xtls-rprx-vision&pbk=Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag&security=reality&sid=75f8575e5396a2fe&sni=nohope-67-s4.mcdeliver.ru&type=tcp&fp=chrome#WHITELIST
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?headerType=none&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&sni=sinavm2.soft10.ir&type=ws&fp=edge#WIFI
+vless://4ab6762c-01e6-458e-b666-3759b149ae07@189.74.116.8:443?flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#WHITELIST
