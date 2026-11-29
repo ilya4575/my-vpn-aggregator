@@ -1,2 +1,2 @@
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.20.6.134:443?type=ws&security=tls&path=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&host=freeceshi6.frii.site&sni=freeceshi6.frii.site&alpn=http%2F1.1&allowInsecure=0&insecure=0#WIFI
-vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws#WHITELIST
+vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?security=reality&type=tcp&sni=swdist.apple.com&fp=ios&flow=xtls-rprx-vision&sid=fa514b83&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ#WIFI
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@94.241.169.245:443?flow=xtls-rprx-vision&security=reality&sni=assets-stw-127.ecom-ai-solutions.com&pbk=Dc90GiubKwF_228EmLUhW5dO5dnvbjc0i-Ez8ikyik0&sid=3512f822e8c39347&fp=android#WHITELIST
