@@ -1,2 +1,2 @@
-vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:443?path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&encryption=none&insecure=0&host=sinavm2.soft10.ir&fp=chrome&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#WIFI
-vless://58cdc3b0-6ea8-000c-9329-6b93919b6d7d@edge-ru3.dataload-cdn.ru:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=3Ah0evSg4EGH8hknXfH7C1mhPsMown5yTyQtq5oKw1k&security=reality&sid=3cb5fdc94a98e1e6&sni=eh.vk.ru&type=tcp&fp=firefox#WHITELIST
+vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=raw&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#WIFI
+vless://f9688dcf-60d0-4a8d-8f2a-f3bdb401c198@185.86.147.85:10457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&fp=chrome&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326#WHITELIST
