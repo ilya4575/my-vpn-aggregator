@@ -1,2 +1,2 @@
-vless://03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a@69.48.201.136:30016?fp=chrome&path=%2Fusserver&security=false&type=ws#WIFI
-vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@212.233.90.78:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&security=reality&sid=2c6df23e&sni=birch-ledger.justext.space&type=tcp&fp=ios#WHITELIST
+vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@nuclear.us.kg:443?encryption=none&type=ws&security=tls&sni=nuclear.us.kg&host=nuclear.us.kg&path=%2Ffree%2F103.101.153.32%3A443#WIFI
+vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.248:8443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=mistypelican.com&type=ws&fp=safari#WHITELIST
