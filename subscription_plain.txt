@@ -1,2 +1,2 @@
-vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=edge#WIFI
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=chrome&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc#WHITELIST
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=edge&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa#WIFI
+vless://53bd4322-5b81-4e24-9e8a-1e85ce862ef8@api.mediaroshcha.cc:443?type=tcp&security=reality&sni=api.mediaroshcha.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox&flow=xtls-rprx-vision#WHITELIST
