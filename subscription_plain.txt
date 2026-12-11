@@ -1,2 +1,2 @@
-vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@mskmmg.dynv6.net:443?encryption=none&security=tls&sni=mskmmg.dynv6.net&fp=firefox&type=ws&host=mskmmg.dynv6.net&path=/ws-msk-de&alpn=http%2F1.1#WIFI
-vless://122153a9-76e6-459e-a41c-415406cd9505@185.178.208.167:443?security=tls&sni=edge-ingest.cyou&type=ws&host=tochkacdn.top&path=%2Fstatic%2Fcollect%2F62da59037c30%2F&fp=android#WHITELIST
+vless://22424ee2-6fe3-42ca-9749-6d4c5a8acc82@188.114.98.0:443?security=tls&type=ws&path=%2Fid-pusat&host=tn1r.eu.cc&packetEncoding=xudp&sni=tn1r.eu.cc&fp=chrome#WIFI
+vless://5ada8411-2f1f-433c-8798-fef78eaa7044@201.51.6.17:8444?encryption=none&flow=xtls-rprx-vision&pbk=8WEIPxMOEOQIUgY-s7UmDsfMtHfMfGkD3FwqcOV_TxQ&security=reality&sid=a8525d632e1208f4&sni=dl.google.com&spx=%2F&type=tcp&fp=edge#WHITELIST
