@@ -1,2 +1,2 @@
-vless://674a9b19-5c04-4041-a453-135d41eb8aae@170.114.45.6:80?fp=unsafe&host=lk-free.crazyhearthacker.store&path=%2F%40Mr_crazy_Heart_Hacker&security=none&type=ws#WIFI
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=qq#WHITELIST
+vless://4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98@n7.20260926-0x.ccwu.cc:443?encryption=none&security=tls&sni=n7.20260926-0x.ccwu.cc&fp=chrome&alpn=http%2F1.1&type=httpupgrade&host=n7.20260926-0x.ccwu.cc&path=%2Ff9NuQ2cBp9yJekL#WIFI
+vless://490fcb18-cefb-460e-845b-6806c043a527@web.belka.tv:20360?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=web.belka.tv&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&sid=26e2b503fada0e3a&fp=android#WHITELIST
