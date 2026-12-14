@@ -1,2 +1,2 @@
-vless://2150219e-b4fa-461e-8d78-ff1db3f05184@f5.w-2.de5.net:443?encryption=none&security=tls&sni=f5.w-2.de5.net&fp=chrome&alpn=http%2F1.1&type=httpupgrade&host=f5.w-2.de5.net&path=%2FC9O3rMzaruAHKyDY#WIFI
-vless://490fcb18-cefb-460e-845b-6806c043a527@web.belka.tv:20360?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=web.belka.tv&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&sid=26e2b503fada0e3a&fp=firefox#WHITELIST
+vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=edge#WIFI
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&mode=gun&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc&fp=edge#WHITELIST
