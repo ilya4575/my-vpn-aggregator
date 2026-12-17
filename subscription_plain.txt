@@ -1,2 +1,2 @@
-vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?insecure=1&type=tcp&security=reality&sni=absolute-disaster.org&fp=firefox&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&sid=&flow=xtls-rprx-vision#WIFI
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&host=live.ok.ru&path=%2Fv1&security=none&type=ws#WHITELIST
+vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&fp=chrome&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp#WIFI
+vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?insecure=1&type=tcp&security=reality&sni=absolute-disaster.org&fp=firefox&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&sid=&flow=xtls-rprx-vision#WHITELIST
