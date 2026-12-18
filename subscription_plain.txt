@@ -1,2 +1,2 @@
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c53d64t.fi17.mirabelt.icu:443?type=tcp&security=reality&sni=c53d64t.fi17.mirabelt.icu&fp=chrome&pbk=LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY&sid=af4f3fb56565d3cd&spx=/&encryption=none#WIFI
-vless://340576d1-22d2-474a-83e2-3b1bad6a95b3@194.55.239.76:443?flow=xtls-rprx-vision&security=reality&sni=212.192.156.15&pbk=hqFk8l_iXDlFtLmkXf8YwBDMl_2Ih1sJTfa0t8fqzWw&sid=61c81e35195e67c1&fp=chrome#WHITELIST
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&mode=multi&fp=chrome#WHITELIST
