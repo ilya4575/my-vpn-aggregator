@@ -1,2 +1,2 @@
-vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u5.0k0.ccwu.cc:443?fp=chrome&security=tls&serviceName=6ITDJcIE4uVBKjp0J&sni=u5.0k0.ccwu.cc&type=grpc#WIFI
-vless://5ae2784f-faf8-2139-aadb-fce8f0a94f2a@entry17.hagrid-connected.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=entry17.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome#WHITELIST
+vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?fp=chrome&path=%2FAXiiovrXQp&security=tls&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws#WIFI
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=chrome#WHITELIST
