@@ -1,2 +1,2 @@
-vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c53d64t.fi17.mirabelt.icu:443?type=tcp&security=reality&sni=c53d64t.fi17.mirabelt.icu&fp=chrome&pbk=LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY&sid=af4f3fb56565d3cd&spx=/&encryption=none#WIFI
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&mode=multi&fp=chrome#WHITELIST
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@quxcf1cme.szf-1ebtukit4v5o-node.552213.xyz:29105?type=tcp&security=reality&flow=xtls-rprx-vision&sni=makona.is&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208#WIFI
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@178.217.98.139:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0&sid=4aedd39bbafa2957&fp=chrome#WHITELIST
