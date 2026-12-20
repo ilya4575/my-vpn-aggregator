@@ -1,0 +1,2 @@
+vless://82a42a0b-1401-4acb-a1d2-9ab8eb192724@5.199.4.151:443?flow=xtls-rprx-vision&security=reality&sni=14360.lumariqis.com&fp=firefox&pbk=lvvYhaqMTSsjGM3LhVVATzVKtBjvnxxQXLFJ2zJmFWs&sid=0a4e2c80#WIFI
+vless://d97468ca-8815-2139-9a20-ce4c75ee9844@192.144.36.53:443?flow=xtls-rprx-vision&security=tls&sni=entry18.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=android#WHITELIST
