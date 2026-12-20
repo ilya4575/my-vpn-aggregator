@@ -1,2 +1,2 @@
-vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.tidalnest.shop&type=raw#WIFI
-vless://0c1b8195-4d52-45b5-88a7-542b6ad07c0b@87.228.33.73:443?alpn=http%2F1.1&encryption=none&host=sel-edge.burn.best&path=%2Fclient%2Fevents%2Feaa64d6c24f0%2F&security=tls&sni=sel-edge.burn.best&type=ws&fp=android#WHITELIST
+vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#WIFI
+vless://7dc04a39-b907-43bd-b227-9c7de6a36407@189.74.118.14:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=android#WHITELIST
