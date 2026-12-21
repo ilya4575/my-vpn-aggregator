@@ -1,2 +1,2 @@
-vless://730eb8ee-703a-4796-9794-fab68c82381e@189.73.45.217:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#WIFI
-vless://ef15ab7f-fda3-4831-88ec-718e3e127e93@5.188.118.39:443?security=tls&sni=cedar39.northcreek.top&alpn=http%2F1.1&type=ws&host=cedar39.northcreek.top&path=%2Fapi%2Fcedar%2Fc39-fi&fp=android#WHITELIST
+vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#WIFI
+vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.18:51156?security=reality&sni=85ce30g.fi25.corvelin.icu&pbk=b2dkDsIAoID3aekqKpYjZjmttlOmlU6WPDpBYxJ68js&sid=ec5a21844640f6e0&type=grpc&serviceName=fbb56003a50e&fp=edge#WHITELIST
