@@ -1,2 +1,2 @@
 vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#WIFI
-vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.18:51156?security=reality&sni=85ce30g.fi25.corvelin.icu&pbk=b2dkDsIAoID3aekqKpYjZjmttlOmlU6WPDpBYxJ68js&sid=ec5a21844640f6e0&type=grpc&serviceName=fbb56003a50e&fp=edge#WHITELIST
+vless://3cff2c98-2206-4ff6-8750-35b49f01e922@189.74.118.16:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=android#WHITELIST
