@@ -1,2 +1,2 @@
-vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#WIFI
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=firefox#WHITELIST
+vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@199.34.228.50:443?security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&type=ws&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&ed=2560#WIFI
+vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.115.10:443?flow=xtls-rprx-vision&security=reality&sni=api.erlenwiese.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#WHITELIST
