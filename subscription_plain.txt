@@ -1,2 +1,2 @@
 vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome#WIFI
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#WHITELIST
+vless://7c73dc0f-d66d-4ae7-b082-81ef0deb61c9@189.74.106.236:443?flow=xtls-rprx-vision&security=reality&sni=api.kieselgarten.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#WHITELIST
