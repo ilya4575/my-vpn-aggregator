@@ -1,2 +1,2 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=9a7c6ct.msk5.hopnode.icu&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&type=tcp&headerType=none#WIFI
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#WHITELIST
+vless://0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b@kclx.eu.org:443?host=kclx.eu.org&path=%2F154.16.10.34-8080&security=tls&sni=kclx.eu.org&type=ws#WIFI
+vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=safari#WHITELIST
