@@ -1,2 +1,2 @@
-vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@172.67.160.192:443?host=nuclear.us.kg&path=%2Ffree%2F1.226.227.169%3A50001&security=tls&sni=nuclear.us.kg&type=ws#WIFI
-vless://0c1bf4e8-561b-4aff-818a-1ca047e1f3a1@168.113.128.70:20107?flow=xtls-rprx-vision&security=tls&sni=giantbarrel.net&type=tcp&fp=ios#WHITELIST
+vless://54a84681-99f5-4cff-b42a-832746b0877d@cdn.jsdelivr.net:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F#WIFI
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#WHITELIST
