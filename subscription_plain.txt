@@ -1,2 +1,1 @@
-vless://1753c03f-39c4-4bf2-ae83-38e90c847e8e@188.114.98.0:443?alpn=http%2F1.1&host=ydyg0908.mynameiszt.eu.org&path=%2F%3Fed%3D2560fp%3Dunsafe&security=tls&sni=ydyg0908.mynameiszt.eu.org&type=ws#WIFI
-vless://7a84171f-d290-4243-a78a-56b805f01fb8@volnagrid.top:443?type=grpc&security=tls&sni=volnagrid.top&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=chrome#WHITELIST
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.137:443?type=ws&security=tls&sni=abibas.nl.eu.org&fp=chrome&host=abibas.nl.eu.org&path=%2Fl33tLhx0SFASG4l9FERJ1g#WIFI
