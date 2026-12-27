@@ -1,1 +1,0 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.139.169:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=xudp&sni=xx.jimobenpao.com&fp=chrome#WIFI
