@@ -1,0 +1,2 @@
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.41.212:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#WIFI
+vless://9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3@147.45.154.76:443?flow=xtls-rprx-vision&security=reality&sni=pptest.userapi.com&pbk=56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o&fp=qq#WHITELIST
