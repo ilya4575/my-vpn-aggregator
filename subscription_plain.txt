@@ -1,2 +1,2 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.41.212:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#WIFI
-vless://9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3@147.45.154.76:443?flow=xtls-rprx-vision&security=reality&sni=pptest.userapi.com&pbk=56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o&fp=qq#WHITELIST
+vless://24916ad0-847d-4522-9e17-f4347dee57fd@172.64.144.243:8443?headerType=none&host=kv.074167.xyz&path=%2F&security=tls&sni=kv.074167.xyz&type=ws&fp=safari#WIFI
+vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:14443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ee.cloude.one&pbk=2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w&sid=8d31ee9fb75b3061&fp=edge#WHITELIST
