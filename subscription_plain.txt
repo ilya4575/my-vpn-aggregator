@@ -1,0 +1,2 @@
+vless://5a35eab4-740e-49dd-851b-a48c1e7bd6d6@188.114.97.1:443?path=/alf-ws-17b2&security=tls&encryption=none&insecure=0&host=wallweb-europe1-feri.orkant.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-europe1-feri.orkant.dev#WIFI
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@195.133.61.26:8447?security=reality&type=tcp&sni=www.cooolbox.bg&flow=xtls-rprx-vision&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&sid=44087498a48b1bce&fp=chrome#WHITELIST
