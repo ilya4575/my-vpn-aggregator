@@ -1,2 +1,2 @@
-vless://5a35eab4-740e-49dd-851b-a48c1e7bd6d6@188.114.97.1:443?path=/alf-ws-17b2&security=tls&encryption=none&insecure=0&host=wallweb-europe1-feri.orkant.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-europe1-feri.orkant.dev#WIFI
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@195.133.61.26:8447?security=reality&type=tcp&sni=www.cooolbox.bg&flow=xtls-rprx-vision&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&sid=44087498a48b1bce&fp=chrome#WHITELIST
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&fp=chrome&type=ws&sni=site.check-looks.space&host=site.check-looks.space&alpn=http%2F1.1#WIFI
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios#WHITELIST
