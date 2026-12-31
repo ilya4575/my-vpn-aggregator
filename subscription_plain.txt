@@ -1,2 +1,2 @@
-vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&type=ws&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&sni=tjc.ensf.top&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#WIFI
-vless://a4256f93-bffe-43e0-81ee-58139264e67f@103.71.20.99:443?security=reality&type=tcp&sni=ru1.amanservice.online&flow=xtls-rprx-vision&pbk=JFQU5zIlnsFdnl5aKqugm0rFy0ddM89GLrOh9VQ4Dhc&sid=d1d23c4137d41d81&fp=chrome#WHITELIST
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@188.164.156.216:8447?security=reality&type=tcp&sni=www.cooolbox.bg&flow=xtls-rprx-vision&fp=chrome&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&sid=44087498a48b1bce#WIFI
+vless://cfdece4b-8f92-07d1-a9ff-ccc48dc92125@37.233.80.178:3443?security=reality&encryption=none&pbk=iiNPbxZSCUtCTb_E4MAESgZKO5JXBdauXX8xKzF9KkA&headerType=&type=tcp&flow=xtls-rprx-vision&sni=nic.ee&allowInsecure=0&fp=chrome#WHITELIST
