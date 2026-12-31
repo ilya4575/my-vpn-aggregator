@@ -1,2 +1,2 @@
-vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&type=ws&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&sni=tjc.ensf.top&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#WIFI
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=android#WHITELIST
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.37.8.234:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev#WIFI
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@5.178.87.175:443?flow=xtls-rprx-vision&security=reality&sni=pivo.belka.tv&pbk=xYrThGldKzUkFujlSUe5PZ2wP1_SmiwOaEV6O0190g0&sid=c5f5c3a4dc1ef08c&fp=android#WHITELIST
