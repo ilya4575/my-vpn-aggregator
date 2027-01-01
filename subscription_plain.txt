@@ -1,2 +1,2 @@
-vless://0656dfce-6bdc-4dec-8c0b-c4a1291678e6@cst2423asjhdwgajas.0816bet.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=e-business.co.jp&fp=chrome&pbk=PSZE2TrEOaMG-k4h-Q7k3891yIn0FY8BOedBnscnPC8&sid=0a8659461d&spx=%2F089b60b96cc8be4&type=tcp&headerType=none#WIFI
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=chrome#WHITELIST
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:443?security=reality&type=tcp&sni=ru-366-72e2.tunel-to-russia.site&flow=xtls-rprx-vision&fp=chrome&pbk=XP5ncyNO7_GpzAQi8_0hck3Lb3fIsftbVTLxdNBTBEw&sid=19ffafab9ab9f800#WIFI
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#WHITELIST
